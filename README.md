@@ -1,4 +1,4 @@
-# 🚚 Delivery Performance Dashboard (Jan–Jun 2020)
+# 🚚 Delivery Performance Analysis (Jan–Jun 2020)
 
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Data Blending](https://img.shields.io/badge/Data%20Blending-ETL-34A853?style=for-the-badge)
