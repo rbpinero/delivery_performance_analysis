@@ -89,8 +89,8 @@ The dashboard supports logistics and operations managers in:
 | Resource | Description |
 | :--- | :--- |
 | 🔗 [Live Data Studio Report](https://datastudio.google.com/u/1/reporting/4f903f51-e217-419f-934b-22c7ccf1fdb0/page/yYbXF) | Interactive 3-page online dashboard with dynamic filtering |
-| 📁 `datasets/` | Source datasets (`Warehouse.csv`, `Stores.csv` and `Delivery_integrated`) |
-| 🖼️ `screenshots/` | Blended data schema and dashboard page previews shown below |
+| 📁 [`datasets/`](datasets/) | Source datasets (`Warehouse.csv`, `Stores.csv` and `Delivery_integrated`) |
+| 🖼️ [`screenshots/`](screenshots/) | Blended data schema and dashboard page previews shown below |
 
 ## Data Sources & Dashboard Preview
 
